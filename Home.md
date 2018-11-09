@@ -8,7 +8,7 @@ Welcome to the KorDevAus wiki!
 
 ## Architecture ##
 
-* CI/CD Pipeline
+* [CI/CD Pipeline](https://github.com/TeamKDA/KorDevAus/wiki/CI-CD-Pipeline)
 * Web Application Workflow
 * Announcement API Workflow
 * RSVP Workflow
