@@ -1,1 +1,1 @@
-<p style="text-align: center;">2018 <a href="https://koreandevelopersaustralia.org" target="_blank">Korean Developers Australia</a></p>
+2018 [Korean Developers Australia](https://koreandevelopersaustralia.org)
