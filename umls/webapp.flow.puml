@@ -1,0 +1,41 @@
+@startuml WebApp
+
+participant "WebApp" as webapp
+participant "Azure AD B2C" as aadb2c
+participant "API Gateway" as apim
+participant "API" as fncapp
+participant "Application Insights" as appins
+participant "Database" as sqlsvr
+
+activate webapp
+webapp -> aadb2c: Auth details
+
+activate aadb2c
+aadb2c -> webapp: Access token
+
+deactivate aadb2c
+webapp -> apim: Request
+
+activate apim
+apim -> fncapp: Request
+
+activate fncapp
+fncapp -> sqlsvr: Data
+
+activate sqlsvr
+fncapp -> apim: Response
+
+deactivate sqlsvr
+apim -> webapp: Response
+
+deactivate apim
+fncapp -> appins: Log
+deactivate fncapp
+
+activate appins
+webapp -> appins: Log
+
+deactivate appins
+deactivate webapp
+
+@enduml
